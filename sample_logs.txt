@@ -1,0 +1,12 @@
+2026-08-23 10:15:32|ERROR|api.orders|Timeout connecting to database
+2026-08-23 10:15:33|INFO|api.users|User login successful
+2026-08-23 10:15:34|ERROR|api.payments|Payment gateway unreachable
+2026-08-23 10:15:35|WARN|api.orders|Retry attempt 1 for order ORD123
+2026-08-23 10:16:01|ERROR|api.orders|Timeout connecting to database
+2026-08-23 10:16:20|ERROR|api.orders|Database connection pool exhausted
+2026-08-23 10:17:05|INFO|api.payments|Payment processed successfully
+2026-08-23 10:17:40|ERROR|api.payments|Payment gateway unreachable
+2026-08-23 10:18:10|ERROR|api.payments|Payment gateway timeout
+2026-08-23 10:19:00|WARN|api.users|Slow response time detected
+2026-08-23 10:19:45|ERROR|api.auth|Invalid token signature
+2026-08-23 10:20:30|INFO|api.orders|Order ORD124 created

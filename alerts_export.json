@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-08-25 01:28:01",
+  "total_logs": 12,
+  "threshold": 2,
+  "alerts": [
+    {
+      "module": "api.orders",
+      "error_count": 3,
+      "sample_messages": [
+        "Timeout connecting to database",
+        "Timeout connecting to database",
+        "Database connection pool exhausted"
+      ],
+      "severity": "warning"
+    },
+    {
+      "module": "api.payments",
+      "error_count": 3,
+      "sample_messages": [
+        "Payment gateway unreachable",
+        "Payment gateway unreachable",
+        "Payment gateway timeout"
+      ],
+      "severity": "warning"
+    }
+  ]
+}

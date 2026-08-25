@@ -1,0 +1,4 @@
+sentiment,count,average_rating
+Negative,4,1.75
+Positive,4,4.75
+Neutral,2,3.0

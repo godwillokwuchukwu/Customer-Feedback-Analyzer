@@ -1,0 +1,10 @@
+FB001|alice@example.com|Positive|Great product, love the UI|5
+FB002|bob@example.com|Negative|Too expensive, missing features|2
+FB003|carol@example.com|Positive|Fast support, helpful team|4
+FB004|dave@example.com|Neutral|It works as expected, nothing special|3
+FB005|erin@example.com|Negative|Buggy interface, crashes often|1
+FB006|frank@example.com|Positive|Excellent value and great support|5
+FB007|grace@example.com|Negative|Missing features I need daily|2
+FB008|heidi@example.com|Positive|Love the fast performance|5
+FB009|ivan@example.com|Neutral|Average experience overall|3
+FB010|judy@example.com|Negative|Too expensive for what it offers|2
